@@ -1,23 +1,36 @@
-# low-battery
-「今日は無理しないでいい」を判断するためのアプリ。
-## 概要
-LowBattery は、1日の元気を「バッテリー」として可視化し、
-頑張りすぎず休む判断を助けるシンプルなアプリです。
-## コンセプト
-- やる気が出ない日は、サボっていい
-- 休むことも行動のひとつ
-- 自分の状態を数値で把握する
-## 主な機能
-- 睡眠時間によるバッテリー回復
-- 授業・バイト時間によるバッテリー消耗
-- 個人差を反映した増減率設定
-- 今日の状態に応じたメッセージ表示
-## 想定ユーザー
-忙しくて疲れが溜まりやすい大学生
-## 技術スタック（予定）
-- JavaScript
-- フロントエンド：Next.js
-- データ保存：localStorage
-## 開発方針
-まずはログイン不要のMVPを作成し、
-最低限「今日は無理していいか／休むべきか」が分かることを目指す。
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+## Getting Started
+
+First, run the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
